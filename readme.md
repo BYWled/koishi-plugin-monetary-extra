@@ -7,6 +7,7 @@
 <p align="center">
 	<a href="https://www.npmjs.com/package/koishi-plugin-monetary-extra"><img src="https://img.shields.io/npm/v/koishi-plugin-monetary-extra?style=for-the-badge&logo=npm" alt="npm" /></a>
 	<a href="https://github.com/BYWled/koishi-plugin-monetary-extra"><img src="https://img.shields.io/github/stars/BYWled/koishi-plugin-monetary-extra?style=for-the-badge&logo=github" alt="GitHub Stars" /></a>
+	<a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red?style=for-the-badge" alt="MITNC-1.0 License" /></a>
 </p>
 
 <p align="center">
